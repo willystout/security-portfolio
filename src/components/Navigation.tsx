@@ -5,7 +5,7 @@ export default function Navigation() {
         <nav className="bg-gray-900 text-white p-4">
             <div className="max-w-6xl mx-auto flex justify-between items-center">
                 <Link href="/" className="text-xl font-bold">
-                    Your Name
+                    William Stout
                 </Link>
                 <div className="space-x-6">
                     <Link href="/" className="hover:text-blue-400 transition-colors">
